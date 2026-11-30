@@ -4,7 +4,8 @@
 
 File:   vvget_ctl.py
 
-2026.1119:  Added white balance RGB gains controls.
+2026.1130.  Removed denoise settings.
+2026.1119.  Added white balance RGB gains controls.
 2026.0909.  Created a v4l2-ctl-like wrapper around vvget for Sony imx camera
             sensors (imx900 global shutter, imx678, imx662) that run through the
             Vivante ISP. Provides --list-ctrls / --get-ctrl / --set-ctrl so the
@@ -626,7 +627,7 @@ def save_default(cam_id, path, overrides, restart=False, service=ISP_SERVICE):
 # ---------------------------------------------------------------------------
 def main():
     parser = argparse.ArgumentParser(
-        # description="v4l2-ctl-like control tool for Sony imx cameras via vvget",
+        description="v4l2-ctl-like control tool for Sony imx cameras via vvget, ver 1.23",
         prog="vvget_ctl",
     )
     parser.add_argument(
