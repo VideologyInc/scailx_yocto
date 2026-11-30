@@ -11,6 +11,8 @@
     "path": "sw-update",
     "originalPort": 8080,
     "proxyPort": 3002,
-    "dev": false
+    "dev": false,
+    "spoolDir": "/storage/tmp/sw-update",
+    "spoolThresholdBytes": 67108864
   }
 ]
