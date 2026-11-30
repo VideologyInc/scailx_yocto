@@ -114,8 +114,6 @@ CONTROLS = [
      "group": "toggle", "unit": "", "min": 0, "max": 1, "step": 1, "default": 1},
     {"id": "gamma", "window": "GAMMA ON/OFF", "type": "bool",
      "group": "toggle", "unit": "", "min": 0, "max": 1, "step": 1, "default": 1},
-    {"id": "denoise", "window": "DPF ON/OFF", "type": "bool",
-     "group": "toggle", "unit": "", "min": 0, "max": 1, "step": 1, "default": 1},
 
     # --- AWB reset (write-only control) ---
     # vvget "AWB Reset" re-drives the white-balance gains from the current scene
@@ -628,7 +626,7 @@ def save_default(cam_id, path, overrides, restart=False, service=ISP_SERVICE):
 # ---------------------------------------------------------------------------
 def main():
     parser = argparse.ArgumentParser(
-        description="v4l2-ctl-like control tool for Sony imx cameras via vvget, ver 1.22",
+        # description="v4l2-ctl-like control tool for Sony imx cameras via vvget",
         prog="vvget_ctl",
     )
     parser.add_argument(

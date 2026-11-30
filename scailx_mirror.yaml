@@ -1,7 +1,7 @@
 # scailx yocto for Videology
 #
 # Authors:
-#   Kobus Goosen and Jianping Ye
+#   Kobus Goosen | Jianping Ye | Khairi
 #
 # SPDX-License-Identifier: MIT
 #
@@ -67,9 +67,9 @@ local_conf_header:
   threads: |
     BB_NUMBER_THREADS = "4"
     PARALLEL_MAKE = "-j 8"
-# This version is for public release
+# This version is for private test release
   distro: |
-    SCAILX_VERSION="0.20.16"
+    SCAILX_VERSION="0.20.17"
     PACKAGE_CLASSES = "package_ipk"
   folders: |
     BB_GENERATE_MIRROR_TARBALLS = "1"
