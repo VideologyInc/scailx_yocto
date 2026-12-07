@@ -31,10 +31,10 @@ repos:
   scailx-sony:
     branch: master
     url: https://github.com/VideologyInc/scailx_sony_sensors.git
-    # Latest update from framos-vvcam-module with fixed imx drivers 
+    # Latest update from framos-vvcam-module with fixed imx drivers frequency
     # devtool modify => update-recipe command  => bbappend file etc.
-    # commit: 87682b57bfd067a1822ed6ce9b5e6778688779f1
-    commit: 095fd3a6fd7d1ed6913ed780c661f57a230f7e9b
+    # commit: 095fd3a6fd7d1ed6913ed780c661f57a230f7e9b
+    commit: d50fff28f17d1a09c20f5bb8d9082f78bd63a900
     layers:
       framos-layer:
   meta-scailx-flir:
@@ -64,7 +64,7 @@ local_conf_header:
     PARALLEL_MAKE = "-j 8"
 # This version is for private test release
   distro: |
-    SCAILX_VERSION="0.20.17"
+    SCAILX_VERSION="0.20.18"
     PACKAGE_CLASSES = "package_ipk"
   folders: |
     BB_GENERATE_MIRROR_TARBALLS = "1"
