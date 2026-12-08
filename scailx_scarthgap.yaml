@@ -64,7 +64,7 @@ local_conf_header:
     PARALLEL_MAKE = "-j 8"
 # This version is for private test release
   distro: |
-    SCAILX_VERSION="0.20.18"
+    SCAILX_VERSION="0.20.18fps"
     PACKAGE_CLASSES = "package_ipk"
   folders: |
     BB_GENERATE_MIRROR_TARBALLS = "1"
