@@ -11,6 +11,7 @@ SRC_URI = "git://${GO_IMPORT};branch=master;protocol=https"
 SRC_URI += "file://0001-remove-non-scailx-inputs.patch;patchdir=src/${GO_IMPORT}"
 
 PV = "1.9.9"
+PR = "r1"
 GO_EXTRA_LDFLAGS = "-s -w"
 export CGO_ENABLED = "0"
 GO_INSTALL = "${GO_IMPORT}"
