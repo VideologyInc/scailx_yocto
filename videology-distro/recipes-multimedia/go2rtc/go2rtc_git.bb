@@ -75,8 +75,7 @@ do_install:append(){
     # Files to default target folder do NOT need to add to {PN}.
     install -m 0755 ${WORKDIR}/create_cams_config.py ${D}${bindir}/
     install -m 0755 ${WORKDIR}/go2rtc-create-cams-config.py ${D}${bindir}/
-    install -m 0644 ${WORKDIR}/camera_dict.json ${D}${sysconfdir}/default/
-    install -m 0644 ${WORKDIR}/camera_gst_dict.json ${D}${sysconfdir}/default/
+
     rm -rf ${D}${bindir}/go2rtc_*
 
     # Boson files will be installed on target /opt/imx8-isp/boson/.
@@ -96,6 +95,10 @@ do_install:append(){
     # Two binary files to standard target folder do not need to add to {PN}.
     install -m 0755 ${WORKDIR}/imx/libjsoncpp.so.21 ${D}${libdir}/
     install -m 0755 ${WORKDIR}/imx/vvget ${D}${bindir}/
+
+	# Now install 2 json files to /opt/imx-isp/ instead.
+    install -m 0755 ${WORKDIR}/camera_dict.json ${D}/opt/imx8-isp/
+    install -m 0755 ${WORKDIR}/camera_gst_dict.json ${D}/opt/imx8-isp/
     
     # Multiple json and txt + sh files to target /opt/imx8-isp/imx/.
     for f in ${WORKDIR}/imx/*.json; do install -m 0755 $f ${D}/opt/imx8-isp/imx/ ; done
@@ -125,6 +128,8 @@ FILES:${PN} += "/opt/imx8-isp/imx/imx900.json"
 FILES:${PN} += "/opt/imx8-isp/imx/imx_para_tmp.txt"
 FILES:${PN} += "/opt/imx8-isp/imx/imx_para_values.txt"
 
+FILES:${PN} += "/opt/imx8-isp/camera_dict.json"
+FILES:${PN} += "/opt/imx8-isp/camera_gst_dict.json"
 
 INSANE_SKIP:${PN} += "already-stripped"
 INHIBIT_PACKAGE_STRIP = "1"

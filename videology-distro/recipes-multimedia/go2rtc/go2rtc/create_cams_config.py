@@ -29,6 +29,8 @@ File:   create_cams_config.py
 
 2026.0819.  Changed camera_id as csi0 and csi1 for non-usb cameras.
 
+2026.1214.  Changed camera_gst_dict.json imx fps list and 2 json file location to /opt/imx8-isp/.
+
 By:			Kobus (in 2025 and before), jye@videologyinc.com and mmikhaliuk@piesoft.us
 
 """
@@ -40,15 +42,16 @@ By:			Kobus (in 2025 and before), jye@videologyinc.com and mmikhaliuk@piesoft.us
 # imx series = imx          => imx
 
 # Camera key words in device tree and its regular names
+# Now changed 2 json file location to /opt/imx8-isp/
 try:
-    with open("/etc/default/camera_dict.json", "r") as f:
+    with open("/opt/imx8-isp/camera_dict.json", "r") as f:
         camera_dict = json.load(f)
 except:
     from vdlg_lvds.detect_cameras_live import camera_dict
 
 # Camera gst dict (high resolution, low resolution and format multiple settings tuples with 5 items each)
 try:
-    with open("/etc/default/camera_gst_dict.json", "r") as f:
+    with open("/opt/imx8-isp/camera_gst_dict.json", "r") as f:
         camera_gst_dict = json.load(f)
 except:
     from vdlg_lvds.detect_cameras_live import camera_gst_dict
